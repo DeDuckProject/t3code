@@ -4,6 +4,10 @@
   "private": true,
   "main": "index.ts",
   "scripts": {
+    "watch:prepare": "node scripts/wrist.mts prepare",
+    "watch:ios": "node scripts/wrist.mts ios",
+    "watch:release": "node scripts/wrist.mts release",
+    "watch:metro": "node scripts/wrist.mts metro",
     "dev": "expo start",
     "dev:client": "APP_VARIANT=development expo start --dev-client --scheme t3code-dev --lan",
     "dev:client:reset": "APP_VARIANT=development expo start --dev-client --scheme t3code-dev --clear --lan",

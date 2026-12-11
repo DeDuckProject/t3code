@@ -14145,5 +14145,20 @@
       "v": "v"
     },
     " % utilisé à ce stade"
-  ]
+  ],
+  "3467b665eee5f468": "Thread is unavailable. Refresh your watch.",
+  "b64b4c98bd0545d6": "Thread is no longer in the recent list. Refresh your watch.",
+  "9ab1251276b80ce0": "No assistant response yet.",
+  "e351dad8adb52c7c": "Thread is still loading. Open it on your iPhone and retry.",
+  "535fb7d608b1405d": "Connect your iPhone to this environment before replying.",
+  "2e83bdcdea278bdb": "Delivery could not be confirmed.",
+  "b189aba7b4183f2f": "Watch request is too large.",
+  "1be00fa2ac3b701f": "Unsupported Watch request. Update both apps.",
+  "74f2b296d4a8f56d": "Select a thread on your watch again.",
+  "ad0d95bde78c1c39": "Reply must contain between 1 and 2,000 characters.",
+  "8f8b42d6c8c1ae0f": "Invalid Watch request.",
+  "14d8b19d28ec1d6a": "This reply identifier was already used. Compose a new reply.",
+  "fe6f44c91575834c": "Refresh your watch and connect your iPhone with permission to reply.",
+  "5e5b18f2428c10ff": "Could not confirm delivery. Check the thread on your phone, then retry this same reply if needed.",
+  "b5de31ec4b955be3": "Open the companion app on your iPhone and try again."
 }
